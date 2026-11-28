@@ -1,0 +1,122 @@
+[
+  {
+    "series_id": "night-shift-heiress",
+    "episode": 1,
+    "duration_sec": 46.0,
+    "markets": ["US", "BR", "ID"],
+    "languages": ["en", "pt", "id"],
+    "grade": {"US": "PG-13", "BR": "14", "ID": "13+"},
+    "content_flags": ["violence:moderate", "language:mild", "sexual:mild", "drugs:none"],
+    "hook_events": [0.6, 2.4, 5.8, 9.2, 13.6, 18.0, 23.4, 28.8, 34.2, 39.6, 43.8],
+    "paywall": {"free_episodes": 3, "unlock_episode": 4, "cliffhanger_at": 44.0, "unlock_price_usd": 0.49},
+    "assets": {"cover_text": "她替姐姐嫁进豪门", "cover_ratio": "9:16", "safe_area_ok": true},
+    "telemetry": ["episode_impression", "episode_click", "play_3s", "episode_complete", "paywall_view", "paywall_click"],
+    "cues": {
+      "en": [
+        {"start": 0.6, "end": 2.4, "text": "You are not my sister."},
+        {"start": 2.8, "end": 5.8, "text": "She ran. Someone had to wear it."},
+        {"start": 6.2, "end": 9.2, "text": "Say your name. The real one."},
+        {"start": 9.6, "end": 13.6, "text": "Say it and the wedding stops."},
+        {"start": 14.0, "end": 18.0, "text": "I signed the papers this morning."},
+        {"start": 18.4, "end": 22.8, "text": "Papers do not make a wife."},
+        {"start": 23.2, "end": 27.6, "text": "Then teach me what does."},
+        {"start": 28.0, "end": 32.4, "text": "Careful. I do not repeat."},
+        {"start": 32.8, "end": 37.0, "text": "Neither do I."},
+        {"start": 37.4, "end": 41.2, "text": "Then we will get along."},
+        {"start": 41.6, "end": 44.0, "text": "The door opens."}
+      ],
+      "pt": [
+        {"start": 0.6, "end": 2.4, "text": "Você não é minha irmã."},
+        {"start": 2.8, "end": 5.8, "text": "Ela fugiu. Alguém tinha que usar."},
+        {"start": 6.2, "end": 9.2, "text": "Diga seu nome. O verdadeiro."},
+        {"start": 9.6, "end": 13.6, "text": "Diga e o casamento acaba."},
+        {"start": 14.0, "end": 18.0, "text": "Assinei os papéis hoje."},
+        {"start": 18.4, "end": 22.8, "text": "Papéis não fazem uma esposa."},
+        {"start": 23.2, "end": 27.6, "text": "Então me ensine o que faz."},
+        {"start": 28.0, "end": 32.4, "text": "Cuidado. Eu não repito."},
+        {"start": 32.8, "end": 37.0, "text": "Eu também não."},
+        {"start": 37.4, "end": 41.2, "text": "Então vamos nos dar bem."},
+        {"start": 41.6, "end": 44.0, "text": "A porta se abre."}
+      ],
+      "id": [
+        {"start": 0.6, "end": 2.4, "text": "Kamu bukan adikku."},
+        {"start": 2.8, "end": 5.8, "text": "Dia kabur. Seseorang harus memakainya."},
+        {"start": 6.2, "end": 9.2, "text": "Sebut namamu. Yang sebenarnya."},
+        {"start": 9.6, "end": 13.6, "text": "Sebutkan dan pernikahan batal."},
+        {"start": 14.0, "end": 18.0, "text": "Aku menandatangani berkas pagi ini."},
+        {"start": 18.4, "end": 22.8, "text": "Berkas tidak menjadikan istri."},
+        {"start": 23.2, "end": 27.6, "text": "Kalau begitu ajari aku."},
+        {"start": 28.0, "end": 32.4, "text": "Hati-hati. Aku tidak mengulang."},
+        {"start": 32.8, "end": 37.0, "text": "Aku juga tidak."},
+        {"start": 37.4, "end": 41.2, "text": "Kalau begitu kita cocok."},
+        {"start": 41.6, "end": 44.0, "text": "Pintu terbuka."}
+      ]
+    }
+  },
+  {
+    "series_id": "night-shift-heiress",
+    "episode": 2,
+    "duration_sec": 44.0,
+    "markets": ["US", "BR"],
+    "languages": ["en", "pt"],
+    "grade": {"US": "PG-13", "BR": "14"},
+    "content_flags": ["violence:mild", "language:moderate", "sexual:mild", "drugs:none"],
+    "hook_events": [1.0, 3.4, 7.2, 11.0, 15.6, 20.2, 25.0, 29.8, 34.6, 39.0, 42.2],
+    "paywall": {"free_episodes": 3, "unlock_episode": 4, "cliffhanger_at": 42.4, "unlock_price_usd": 0.49},
+    "assets": {"cover_text": "婚礼当天她消失了", "cover_ratio": "9:16", "safe_area_ok": true},
+    "telemetry": ["episode_impression", "episode_click", "play_3s", "episode_complete", "paywall_view", "paywall_click", "d1_retention"],
+    "cues": {
+      "en": [
+        {"start": 1.0, "end": 3.4, "text": "The ring is cold."},
+        {"start": 3.8, "end": 7.2, "text": "Everything here is cold."},
+        {"start": 7.6, "end": 11.0, "text": "Including the man you picked."},
+        {"start": 11.4, "end": 15.6, "text": "I did not pick him. The board did."},
+        {"start": 16.0, "end": 20.2, "text": "Then the board can marry him."},
+        {"start": 20.6, "end": 25.0, "text": "Lower your voice."},
+        {"start": 25.4, "end": 29.8, "text": "The staff hear everything."},
+        {"start": 30.2, "end": 34.6, "text": "Let them. I am done hiding."},
+        {"start": 35.0, "end": 39.0, "text": "You are not done paying."},
+        {"start": 39.4, "end": 42.4, "text": "Then bill my sister."}
+      ],
+      "pt": [
+        {"start": 1.0, "end": 3.4, "text": "O anel está frio."},
+        {"start": 3.8, "end": 7.2, "text": "Tudo aqui é frio."},
+        {"start": 7.6, "end": 11.0, "text": "Inclusive o homem que você escolheu."},
+        {"start": 11.4, "end": 15.6, "text": "Eu não escolhi. O conselho escolheu."},
+        {"start": 16.0, "end": 20.2, "text": "Então o conselho que se case."},
+        {"start": 20.6, "end": 25.0, "text": "Baixe a voz."},
+        {"start": 25.4, "end": 29.8, "text": "Os funcionários ouvem tudo."},
+        {"start": 30.2, "end": 34.6, "text": "Que ouçam. Cansei de esconder."},
+        {"start": 35.0, "end": 39.0, "text": "Você ainda não terminou de pagar."}
+      ]
+    }
+  },
+  {
+    "series_id": "night-shift-heiress",
+    "episode": 3,
+    "duration_sec": 48.0,
+    "markets": ["US", "ID"],
+    "languages": ["en", "id"],
+    "grade": {"US": "PG-13", "ID": "13+"},
+    "content_flags": ["violence:strong", "language:moderate", "sexual:mild", "drugs:none"],
+    "hook_events": [0.8, 3.2, 6.8, 10.4, 14.8, 19.2, 24.0, 28.6, 33.4, 38.2, 43.0],
+    "paywall": {"free_episodes": 3, "unlock_episode": 3, "cliffhanger_at": 30.0, "unlock_price_usd": 0.49},
+    "assets": {"cover_text": "他把遗嘱摔在她脸上", "cover_ratio": "9:16", "safe_area_ok": false},
+    "telemetry": ["episode_impression", "episode_click", "play_3s", "episode_complete", "paywall_view"],
+    "cues": {
+      "en": [
+        {"start": 0.8, "end": 3.2, "text": "Read it again. Out loud."},
+        {"start": 3.6, "end": 6.8, "text": "He left you nothing but the debt."},
+        {"start": 7.2, "end": 10.4, "text": "Then I will pay it with his name."},
+        {"start": 10.8, "end": 14.8, "text": "You have no name in this house."},
+        {"start": 15.2, "end": 19.2, "text": "I have the one he signed."},
+        {"start": 19.6, "end": 24.0, "text": "That signature is worth nothing."},
+        {"start": 24.4, "end": 28.6, "text": "Then why did you hide it?"},
+        {"start": 29.0, "end": 33.4, "text": "Get out of my office."},
+        {"start": 33.8, "end": 38.2, "text": "Your office. For now."},
+        {"start": 38.6, "end": 43.0, "text": "The lawyer is already here."}
+      ],
+      "id": []
+    }
+  }
+]

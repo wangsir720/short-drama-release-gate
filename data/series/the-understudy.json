@@ -1,0 +1,82 @@
+[
+  {
+    "series_id": "the-understudy",
+    "episode": 1,
+    "duration_sec": 42.0,
+    "markets": ["US", "JP"],
+    "languages": ["en", "ja"],
+    "grade": {"US": "PG-13", "JP": "G"},
+    "content_flags": ["violence:mild", "language:mild", "sexual:none", "drugs:none"],
+    "hook_events": [0.6, 2.8, 6.2, 9.8, 13.4, 17.6, 21.8, 26.0, 30.4, 34.8, 38.6],
+    "paywall": {"free_episodes": 5, "unlock_episode": 6, "cliffhanger_at": 40.2, "unlock_price_usd": 0.99},
+    "assets": {"cover_text": "替身站上了舞台", "cover_ratio": "9:16", "safe_area_ok": true},
+    "telemetry": ["episode_impression", "episode_click", "play_3s", "episode_complete", "paywall_view", "paywall_click", "d1_retention"],
+    "cues": {
+      "en": [
+        {"start": 0.6, "end": 2.8, "text": "She is not coming back."},
+        {"start": 3.2, "end": 6.2, "text": "Then the understudy goes on."},
+        {"start": 6.6, "end": 9.8, "text": "Nobody paid to see me."},
+        {"start": 10.2, "end": 13.4, "text": "They paid to see the part."},
+        {"start": 13.8, "end": 17.6, "text": "The part does not shake."},
+        {"start": 18.0, "end": 21.8, "text": "Yours is shaking right now."},
+        {"start": 22.2, "end": 26.0, "text": "Give me one minute."},
+        {"start": 26.4, "end": 30.4, "text": "You have thirty seconds."},
+        {"start": 30.8, "end": 34.8, "text": "Then watch closely."},
+        {"start": 35.2, "end": 38.6, "text": "Curtain up."},
+        {"start": 39.0, "end": 40.2, "text": "Lights."}
+      ],
+      "ja": [
+        {"start": 0.6, "end": 2.8, "text": "彼女は戻らない。"},
+        {"start": 3.2, "end": 6.2, "text": "なら代役が立つ。"},
+        {"start": 6.6, "end": 9.8, "text": "私を見に来た客はいない。"},
+        {"start": 10.2, "end": 13.4, "text": "客は役を見に来た。"},
+        {"start": 13.8, "end": 17.6, "text": "役は震えない。"},
+        {"start": 18.0, "end": 21.8, "text": "今、あなたが震えている。"},
+        {"start": 22.2, "end": 26.0, "text": "一分だけください。"},
+        {"start": 26.4, "end": 30.4, "text": "三十秒ある。"},
+        {"start": 30.8, "end": 34.8, "text": "ならよく見て。"},
+        {"start": 35.2, "end": 38.6, "text": "幕が上がる。"},
+        {"start": 39.0, "end": 40.2, "text": "照明。"}
+      ]
+    }
+  },
+  {
+    "series_id": "the-understudy",
+    "episode": 2,
+    "duration_sec": 40.0,
+    "markets": ["US", "JP"],
+    "languages": ["en", "ja"],
+    "grade": {"US": "PG-13", "JP": "G"},
+    "content_flags": ["violence:none", "language:mild", "sexual:none", "drugs:none"],
+    "hook_events": [0.9, 3.2, 6.8, 10.6, 14.4, 18.6, 23.0, 27.4, 31.8, 36.2],
+    "paywall": {"free_episodes": 5, "unlock_episode": 6, "cliffhanger_at": 38.4, "unlock_price_usd": 0.99},
+    "assets": {"cover_text": "掌声是给谁的", "cover_ratio": "9:16", "safe_area_ok": true},
+    "telemetry": ["episode_impression", "episode_click", "play_3s", "episode_complete", "paywall_view", "paywall_click", "d1_retention"],
+    "cues": {
+      "en": [
+        {"start": 0.9, "end": 3.2, "text": "Listen to that."},
+        {"start": 3.6, "end": 6.8, "text": "It is not for you."},
+        {"start": 7.2, "end": 10.6, "text": "It was not for her either."},
+        {"start": 11.0, "end": 14.4, "text": "Then who is it for?"},
+        {"start": 14.8, "end": 18.6, "text": "For whoever is still standing."},
+        {"start": 19.0, "end": 23.0, "text": "She is in the lobby."},
+        {"start": 23.4, "end": 27.4, "text": "Then she can watch too."},
+        {"start": 27.8, "end": 31.8, "text": "You would do that?"},
+        {"start": 32.2, "end": 36.2, "text": "I already did."},
+        {"start": 36.6, "end": 38.4, "text": "Second act."}
+      ],
+      "ja": [
+        {"start": 0.9, "end": 3.2, "text": "その音を聞いて。"},
+        {"start": 3.6, "end": 6.8, "text": "あなたへの音じゃない。"},
+        {"start": 7.2, "end": 10.6, "text": "彼女への音でもない。"},
+        {"start": 11.0, "end": 14.4, "text": "じゃあ誰のために。"},
+        {"start": 14.8, "end": 18.6, "text": "まだ立っている者のために。"},
+        {"start": 19.0, "end": 23.0, "text": "彼女はロビーにいる。"},
+        {"start": 23.4, "end": 27.4, "text": "なら見せてやればいい。"},
+        {"start": 27.8, "end": 31.8, "text": "本当にやるの。"},
+        {"start": 32.2, "end": 36.2, "text": "もうやった。"},
+        {"start": 36.6, "end": 38.4, "text": "第二幕。"}
+      ]
+    }
+  }
+]
